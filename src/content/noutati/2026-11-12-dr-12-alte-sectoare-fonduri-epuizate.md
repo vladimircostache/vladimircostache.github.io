@@ -3,6 +3,8 @@ data: 12.11.2026
 descriere: AFIR a închis pe 11.11 componenta „alte sectoare” de la DR-12. Zootehnia mai poate depune până pe 02.12.2026, iar DR-14 și DR-18 se închid pe 16.11.
 apeluri: dr-12-investitii-pentru-tinerii-fermieri, dr-14-investitii-in-fermele-mici, dr-18-floricultura-plante-medicinale-si-aromatice
 ---
+**Actualizare, 03.12.2026:** pe 24.11.2026 s-au epuizat și fondurile pentru sectorul zootehnic. Sesiunea DR-12 din 2026 e închisă.
+
 AFIR a anunțat pe 11.11.2026 că fondurile pentru componenta „alte sectoare” de la DR-12 „Investiții în consolidarea exploatațiilor tinerilor fermieri instalați și a fermierilor cu vârsta de până la 45 de ani” s-au epuizat. Sesiunea trebuia să dureze până pe 2 decembrie.
 
 ## Ce s-a întâmplat

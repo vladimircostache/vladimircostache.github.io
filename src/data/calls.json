@@ -169,7 +169,7 @@
   "s": "urmeaza",
   "open": "",
   "close": "",
-  "when": "estimat decembrie 2026, după calendarul MIPE",
+  "when": "estimat martie 2027, după calendarul MIPE",
   "sum": "52,9 mil. €",
   "url": "https://mfe.gov.ro/calendar-apeluri-de-finantare/",
   "src": "Ministerul Investițiilor și Proiectelor Europene, calendarul estimativ al apelurilor",
@@ -324,7 +324,7 @@
   "s": "urmeaza",
   "open": "",
   "close": "",
-  "when": "în pregătire; dată estimativă în calendarul MIPE",
+  "when": "în pregătire; estimat februarie 2027, după calendarul MIPE",
   "sum": "19,3 mil. €",
   "url": "https://mfe.gov.ro/calendar-apeluri-de-finantare/",
   "src": "Ministerul Investițiilor și Proiectelor Europene, calendarul estimativ al apelurilor",
@@ -352,7 +352,7 @@
   "s": "urmeaza",
   "open": "",
   "close": "",
-  "when": "în pregătire; dată estimativă în calendarul MIPE",
+  "when": "în pregătire; estimat martie 2027, după calendarul MIPE",
   "sum": "11,8 mil. €",
   "url": "https://mfe.gov.ro/calendar-apeluri-de-finantare/",
   "src": "Ministerul Investițiilor și Proiectelor Europene, calendarul estimativ al apelurilor",
@@ -426,7 +426,7 @@
   "s": "urmeaza",
   "open": "",
   "close": "",
-  "when": "în pregătire; dată estimativă în calendarul MIPE",
+  "when": "în pregătire; estimat februarie 2027, după calendarul MIPE",
   "sum": "9,1 mil. €",
   "url": "https://mfe.gov.ro/calendar-apeluri-de-finantare/",
   "src": "Ministerul Investițiilor și Proiectelor Europene, calendarul estimativ al apelurilor",
@@ -546,7 +546,7 @@
   "s": "urmeaza",
   "open": "",
   "close": "",
-  "when": "în pregătire; dată estimativă în calendarul MIPE",
+  "when": "în pregătire; estimat martie 2027, după calendarul MIPE",
   "sum": "10 mil. €",
   "url": "https://mfe.gov.ro/calendar-apeluri-de-finantare/",
   "src": "Ministerul Investițiilor și Proiectelor Europene, calendarul estimativ al apelurilor",
@@ -604,7 +604,7 @@
   "s": "urmeaza",
   "open": "",
   "close": "",
-  "when": "în pregătire; dată estimativă în calendarul MIPE",
+  "when": "în pregătire; estimat aprilie 2027, după calendarul MIPE",
   "sum": "29,9 mil. €",
   "url": "https://mfe.gov.ro/calendar-apeluri-de-finantare/",
   "src": "Ministerul Investițiilor și Proiectelor Europene, calendarul estimativ al apelurilor",
@@ -768,7 +768,7 @@
   ],
   "s": "deschis",
   "open": "29.09.2026",
-  "close": "30.11.2026",
+  "close": "29.01.2027",
   "sum": "26,8 mil. €",
   "url": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-servicii-de-sprijin-pentru-incluziunea-sociala-a-persoanelor-fara-adapost/",
   "pg": "Incluziune socială",
@@ -855,7 +855,7 @@
   ],
   "s": "deschis",
   "open": "28.09.2026",
-  "close": "27.11.2026",
+  "close": "29.01.2027",
   "sum": "5,7 mil. €",
   "url": "https://oportunitati-ue.gov.ro/apel/infrastructura-si-servicii-comunitare-pentru-copii-vulnerabili-iti-valea-jiului/",
   "pg": "Incluziune socială",
@@ -983,7 +983,7 @@
   ],
   "s": "deschis",
   "open": "06.10.2026",
-  "close": "02.12.2026",
+  "close": "24.11.2026",
   "sum": "169,6 mil. €",
   "url": "https://oportunitati-ue.gov.ro/apel/interventia-dr-12-investitii-in-consolidarea-exploatatiilor-tinerilor-fermieri-instalati-si-a-fermierilor-cu-varsta-de-pana-la-45-de-ani/",
   "pg": "Agricultură și procesare",
@@ -994,12 +994,12 @@
   "srcname": "contorul AFIR și oportunitati-ue.gov.ro",
   "extra": [
    [
-    "298",
-    "proiecte depuse pe componenta sector zootehnic (contor AFIR)"
+    "702",
+    "cereri depuse pe componenta sector zootehnic"
    ],
    [
-    "54,7 mil. €",
-    "valoarea proiectelor depuse pe sectorul zootehnic, la o alocare de 84,8 mil. €"
+    "127,2 mil. €",
+    "valoarea lor, peste plafonul de depunere al sesiunii"
    ],
    [
     "epuizate",
@@ -1007,7 +1007,7 @@
    ]
   ],
   "cod": "DR-12",
-  "when": "termen 02.12.2026, doar pentru sectorul zootehnic; „alte sectoare” s-a închis pe 11.11.2026"
+  "when": ""
  },
  {
   "n": "DR-14: investiții în fermele mici",
@@ -1159,17 +1159,19 @@
   "w": [
    "F"
   ],
-  "s": "urmeaza",
-  "open": "",
-  "close": "",
-  "when": "schema e aprobată, apelul nu e lansat încă",
-  "sum": "în schemă",
-  "url": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5",
-  "srcname": "Ministerul Transporturilor (DGPET), schema 5 „e-MOVE RO”",
+  "s": "deschis",
+  "open": "02.12.2026",
+  "close": "15.01.2027",
+  "when": "",
+  "sum": "77 mil. €",
+  "url": "https://oportunitati-ue.gov.ro/apel/promovarea-infrastructurii-pentru-o-mobilitate-cu-emisii-zero-in-sprijinul-intreprinderilor-si-comunitatilor-e-move-ro-submasura-3-2/",
   "pg": "Mobilitate electrică",
-  "rez": "Infrastructură de reîncărcare pentru vehicule cu emisii zero, cu producție și stocare de energie opțională. Schema e aprobată; apelul nu e lansat încă.",
+  "rez": "Stații publice de încărcare rapidă, cu producție de energie regenerabilă și stocare în același proiect. Apelul pentru Submăsura 3 e deschis.",
   "slug": "e-move-ro",
-  "cod": "Schema 5"
+  "cod": "Schema 5, Submăsura 3",
+  "ghid": "27.11.2026",
+  "url2": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5",
+  "label2": "Ministerul Transporturilor: ghidul final (OMTI nr. 1207/24.11.2026) și calendarul apelului (OMTI nr. 1218/27.11.2026)"
  },
  {
   "n": "Camioane electrice N3 pentru transportul de marfă",
@@ -1185,15 +1187,16 @@
   "s": "deschis",
   "open": "14.09.2026",
   "close": "07.12.2026",
-  "sum": "278,1 mil. lei",
+  "sum": "375,8 mil. lei",
   "url": "https://oportunitati-ue.gov.ro/apel/achizitia-de-vehicule-din-categoria-n2-sau-n3-electrice-cu-baterie-pentru-transportul-rutier-astfel-incat-sa-se-califice-ca-vehicule-cu-emisii-zero-inlocuirea-vehiculelor-pentru-transportul-rutier-d/",
   "url2": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-3/apeluri-de-proiecte",
-  "label2": "Ministerul Transporturilor: OMTI nr. 1141/16.11.2026, termen prelungit până pe 07.12.2026",
+  "label2": "Ministerul Transporturilor: OMTI nr. 1229/07.12.2026, calendarul și bugetul actualizate",
   "pg": "Mobilitate electrică",
   "rez": "Înlocuirea camioanelor de marfă cu camioane electrice (categoria N3), prin Fondul pentru modernizare.",
   "slug": "camioane-electrice-n3",
   "cod": "Schema 3",
-  "ghid": "15.10.2026"
+  "ghid": "15.10.2026",
+  "when": "închis pe 07.12.2026; punctajele se publică pe 11.01.2027"
  },
  {
   "n": "Baterii de stocare stand-alone pentru firme",
@@ -1242,7 +1245,7 @@
   "s": "urmeaza",
   "open": "",
   "close": "",
-  "when": "programul e în curs de operaționalizare; băncile partenere nu sunt încă anunțate",
+  "when": "BID selectează băncile partenere; creditele nu se pot cere încă",
   "sum": "506 mil. lei",
   "url": "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa",
   "srcname": "Banca de Investiții și Dezvoltare (BID)",
@@ -1279,8 +1282,8 @@
   ],
   "s": "deschis",
   "open": "06.10.2026",
-  "close": "27.11.2026",
-  "when": "până pe 27.11.2026, ora 20:00; peste 11.400 de locuri libere la 04.11.2026",
+  "close": "30.12.2026",
+  "when": "până pe 30.12.2026, ora 20:00; aproape 9.000 de locuri libere la 27.11.2026, doar pentru tinerii din regiunile mai puțin dezvoltate și pentru tinerii romi",
   "sum": "17.600 de locuri",
   "url": "https://www.imm.gov.ro/start-up-nation-2024/",
   "src": "Ministerul Economiei, Digitalizării, Antreprenoriatului și Turismului, OG nr. 29/2024",
@@ -1289,8 +1292,8 @@
   "rez": "Cursuri gratuite de antreprenoriat pentru tinerii de 18–29 de ani. Absolvenții își înființează firma și pot cere apoi până la 250.000 lei.",
   "slug": "start-up-nation-cursuri-sesiunea-2",
   "cod": "Pilonul I",
-  "url2": "https://economie.gov.ro/start-up-nation-peste-11-400-de-locuri-disponibile-la-cursurile-gratuite-de-antreprenoriat-inscrierile-continua-pana-pe-27-noiembri/",
-  "label2": "Ministerul Economiei: prelungirea înscrierilor (04.11.2026)"
+  "url2": "https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/",
+  "label2": "Ministerul Economiei: înscrieri prelungite până pe 30.12.2026 (27.11.2026)"
  },
  {
   "n": "Educație timpurie: diversificarea serviciilor (relansare)",
@@ -1474,7 +1477,7 @@
   ],
   "s": "deschis",
   "open": "02.09.2026",
-  "close": "30.11.2026",
+  "close": "31.12.2026",
   "sum": "185 mil. €",
   "url": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-investitii-in-infrastructura-publica-a-centrelor-de-arsi-mari-arsi-din-cadrul-unitatilor-sanitare-publice-care-trateaza-pacienti-critici-dotare/",
   "pg": null,
@@ -1625,7 +1628,7 @@
   ],
   "s": "deschis",
   "open": "30.06.2026",
-  "close": "30.12.2026",
+  "close": "26.02.2027",
   "sum": "40 mil. €",
   "url": "https://oportunitati-ue.gov.ro/apel/5-2-dezvoltarea-infrastructurii-educationale-la-nivelul-invatamantului-primar-si-secundar/",
   "pg": null,

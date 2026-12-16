@@ -6,7 +6,7 @@ Cursul e obligatoriu pentru etapa a doua: firma nou-înființată de absolvent p
 
 ## La ce să fiți atenți
 
-- **Locurile sunt împărțite pe regiuni.** La 04.11.2026 mai erau peste 8.300 de locuri în regiunile mai puțin dezvoltate și doar peste 60 în București-Ilfov, plus locuri separate pentru tinerii romi.
+- **Locurile sunt împărțite pe regiuni.** La 27.11.2026 erau ocupate toate locurile pentru București-Ilfov și pentru persoanele de peste 30 de ani. Mai erau aproape 9.000 de locuri pentru tinerii de 18–30 de ani din regiunile mai puțin dezvoltate și pentru tinerii romi, din aceste regiuni și din București-Ilfov.
 - **Nu pot aplica cei care au mai urmat un curs de antreprenoriat finanțat din fonduri europene.**
 - **Cine s-a înscris în prima etapă, a fost declarat eligibil, dar nu a absolvit** se poate reînscrie prin actualizarea cererii, din contul creat cu același e-mail.
 - **Firma de mai târziu are condiții stricte:** absolventul e asociat unic sau majoritar și administrator, sediul e în regiunea de domiciliu, iar cele două locuri de muncă se păstrează cel puțin 24 de luni.
@@ -17,6 +17,6 @@ Cursul e obligatoriu pentru etapa a doua: firma nou-înființată de absolvent p
 - o adresă de e-mail pe care o folosiți până la final, pentru că din contul legat de ea se fac toți pașii
 - ideea de afacere, cu codul CAEN: cererea de finanțare din etapa a doua se face pe un singur cod
 
-Înscrierea: până pe 27.11.2026, ora 20:00, doar online, pe minimis.imm.gov.ro.
+Înscrierea: până pe 30.12.2026, ora 20:00, doar online, pe minimis.imm.gov.ro.
 
-Surse: comunicatul Ministerului Economiei din 04.11.2026; procedura de implementare a programului Start-Up Nation, ediția 2024. Material informativ, sub rezerva procedurii programului.
+Surse: comunicatele Ministerului Economiei din 04.11.2026 și 27.11.2026; procedura de implementare a programului Start-Up Nation, ediția 2024. Material informativ, sub rezerva procedurii programului.

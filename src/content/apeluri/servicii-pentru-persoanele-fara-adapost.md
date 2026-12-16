@@ -16,6 +16,6 @@ Pentru autoritățile locale, direcțiile de asistență socială, alte institu�
 - acreditarea ca furnizor de servicii sociale, pentru ONG-uri
 - hotărârea de aprobare a proiectului, pentru autoritățile locale
 
-Termenul de depunere e 30.11.2026.
+Termenul de depunere e 29.01.2027, ora 16:00, prelungit de la 30.11.2026 prin Ordinul MIPE nr. 1925/27.11.2026.
 
-Surse: pagina apelului pe oportunitati-ue.gov.ro, citită pe 06.11.2026; Ghidul solicitantului – Condiții generale PIDS, Corrigendum 4. Material informativ, sub rezerva Ghidului solicitantului.
+Surse: pagina apelului pe oportunitati-ue.gov.ro, citită pe 06.11.2026; Ordinul MIPE nr. 1925/27.11.2026; Ghidul solicitantului – Condiții generale PIDS, Corrigendum 4. Material informativ, sub rezerva Ghidului solicitantului.
