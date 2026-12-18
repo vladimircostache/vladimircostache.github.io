@@ -118,13 +118,15 @@
   ],
   "s": "deschis",
   "open": "30.06.2026",
-  "close": "30.12.2026",
+  "close": "26.02.2027",
   "sum": "44,5 mil. €",
   "url": "https://oportunitati-ue.gov.ro/apel/prse-2-1-b-2-2026-sprijinirea-eficientei-energetice-in-cladiri-publice-inclusiv-a-celor-cu-statut-de-monument-istoric-2-1-b-proiecte-ale-caror-documentatii-au-fost-pregatite-prin-instrumentul-ele-2/",
   "pg": "Eficiență energetică pentru clădiri publice",
   "rez": "Renovarea energetică a clădirilor publice din regiunea Sud-Est, inclusiv a celor monument istoric, pentru proiectele pregătite prin instrumentul ELENA.",
   "slug": "eficienta-energetica-in-cladiri-publice-sud-est",
-  "cod": "PRSE/2.1/B/2/2026"
+  "cod": "PRSE/2.1/B/2/2026",
+  "url2": "https://regiosudest.ro/ghiduri/prioritatea-2/apeluri-active/corrigendum-nr-1-2-1-b-actiunea-2-1-imbunatatirea-eficientei-energetice-a-cladirilor-publice-si-a-cladirilor-rezidentiale-operatiunea-b-sprijinirea-eficientei-energetice-in-cladiri-publice-inclusiv-a-celor-cu-statut-de-monument-istoric-14-12-2026",
+  "label2": "ADR Sud-Est: Corrigendum nr. 1, termen prelungit până pe 26.02.2027 (14.12.2026)"
  },
  {
   "n": "Eficiență energetică în clădiri publice, Sud Muntenia (ELENA)",
@@ -488,15 +490,17 @@
   "s": "urmeaza",
   "open": "",
   "close": "",
-  "when": "schema e aprobată; ghidul solicitantului nu e publicat încă",
+  "when": "ghidul solicitantului e în consultare publică din 16.12.2026, timp de 10 zile; depunerea nu a început",
   "sum": "5,313 mld. lei",
-  "url": "https://mfinante.gov.ro/",
+  "url": "https://mfinante.gov.ro/acasa/transparenta/proiecte-acte-normative",
   "src": "Ministerul Finanțelor, HG nr. 643/2026",
   "srcname": "Ministerul Finanțelor",
   "pg": "Inovare și tehnologie",
-  "rez": "Cercetare-dezvoltare urmată de producție, pentru proiecte de 5–50 mil. lei în tehnologii avansate. Schema e aprobată; depunerea începe după publicarea ghidului.",
+  "rez": "Cercetare-dezvoltare urmată de producție, pentru proiecte de 5–50 mil. lei în tehnologii avansate. Ghidul e în consultare publică din 16.12.2026; depunerea începe după publicarea ghidului final.",
   "slug": "techup-romania",
-  "cod": "HG nr. 643/2026"
+  "cod": "HG nr. 643/2026",
+  "url2": "https://www.fonduri-structurale.ro/stiri/42064/consultare-publica-pe-ghidul-pentru-tech-up-romania",
+  "label2": "fonduri-structurale.ro: ghidul TechUp în consultare publică (16.12.2026)"
  },
  {
   "n": "STEP: tehnologii strategice, Vest",
@@ -631,7 +635,7 @@
   "s": "urmeaza",
   "open": "",
   "close": "",
-  "when": "în pregătire; dată estimativă în calendarul MIPE",
+  "when": "în pregătire; estimat aprilie 2027, după calendarul ADR București-Ilfov (10.12.2026)",
   "sum": "46 mil. €",
   "url": "https://mfe.gov.ro/calendar-apeluri-de-finantare/",
   "src": "Ministerul Investițiilor și Proiectelor Europene, calendarul estimativ al apelurilor",
@@ -639,7 +643,9 @@
   "pg": "Inovare și tehnologie",
   "rez": "Dezvoltarea de produse sau procese noi ori mult îmbunătățite, în București și Ilfov. Apelul e în pregătire.",
   "slug": "produse-procese-noi-bucuresti-ilfov",
-  "cod": "PR BI P1/1.2/1/2026"
+  "cod": "PR BI P1/1.2/1/2026",
+  "url2": "https://regiobucuresti-ilfov.ro/calendar-apeluri",
+  "label2": "ADR București-Ilfov: calendarul estimativ al apelurilor (10.12.2026)"
  },
  {
   "n": "Incubatoare și acceleratoare de afaceri, Centru",

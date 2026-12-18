@@ -19,6 +19,6 @@ Pentru cei care se încadrează, apelul merită: Uniunea Europeană și bugetul 
 - hotărârea de aprobare a proiectului, a contribuției proprii și a cheltuielilor neeligibile
 - acordul de parteneriat al proiectului, dacă depuneți împreună cu alte entități
 
-Termenul de depunere e 30.12.2026, ora 14:00.
+Termenul de depunere e 26.02.2027, ora 14:00, după prelungirea din 14.12.2026 (Corrigendum nr. 1). Termenul inițial era 30.12.2026.
 
-Surse: pagina apelului PRSE/2.1/B/2/2026 pe oportunitati-ue.gov.ro; ghidul apelului 2.1.B al Programului Regional Sud-Est. Material informativ, sub rezerva Ghidului solicitantului.
+Surse: pagina apelului PRSE/2.1/B/2/2026 pe oportunitati-ue.gov.ro; Corrigendumul nr. 1 din 14.12.2026, pe regiosudest.ro; ghidul apelului 2.1.B al Programului Regional Sud-Est. Material informativ, sub rezerva Ghidului solicitantului.
