@@ -3,6 +3,8 @@ data: 03.12.2026
 descriere: Firmele pot depune până pe 15.01.2027 proiecte pentru stații publice de încărcare, cu energie regenerabilă și stocare, prin Fondul pentru modernizare.
 apeluri: e-move-ro
 ---
+**Actualizare, 26.12.2026:** termenul de depunere a fost prelungit până pe 15 februarie 2027. Datele de mai jos sunt cele de la lansare. Calendarul nou e în [articolul despre prelungire](@/noutati/e-move-ro-termen-prelungit-15-februarie-ghiduri-noi/).
+
 Ministerul Transporturilor și Infrastructurii a deschis pe 2 decembrie 2026 apelul e-MOVE RO, Submăsura 3, din Fondul pentru modernizare. Cererile se depun în MySMIS2021 până pe **15 ianuarie 2027**. Bugetul e de **77 mil. €**, adică 404,1 mil. lei.
 
 ## Ce s-a schimbat

@@ -13,7 +13,7 @@ Programul se potrivește mai ales proiectelor cu echipamente sau spații, pentru
 - **Se presupune că banca e obligată să dea creditul.** Banca decide după propriile reguli de creditare, chiar dacă îndepliniți condițiile programului. Un plan de afaceri solid contează.
 - **Contribuția proprie e doar „în cont”.** Ea trebuie folosită efectiv în proiect: 10% până la 400.000 €, 15% peste.
 - **Nu se înțeleg obligațiile de 3 ani.** Activele finanțate rămân în firmă, iar majoritatea capitalului rămâne la asociații din diaspora. Excepție: participația poate scădea până la 25% dacă intră un fond de investiții sau un business angel.
-- **Creditul se contractează prea târziu.** Scadența finală e 31.12.2037. Pentru toți cei 10 ani de rambursare, creditul trebuie semnat până la sfârșitul lui 2027. Un proiect de hotărâre, în consultare din 02.12.2026, propune mutarea scadenței la 31.12.2039.
+- **Creditul se contractează prea târziu.** Scadența finală e 31.12.2039, după ghidul publicat de BID. Pentru toți cei 10 ani de rambursare, creditul trebuie semnat până la sfârșitul lui 2029.
 
 ## Ce documente pregătiți
 
@@ -24,6 +24,6 @@ Programul se potrivește mai ales proiectelor cu echipamente sau spații, pentru
 - oferte de preț pentru echipamente sau pentru spațiu
 - un plan de afaceri pentru bancă
 
-La 03.12.2026, programul e aprobat prin HG nr. 601/2026, iar BID selectează băncile partenere, care pot depune cereri până pe 31.03.2027. Lista lor nu e publicată, deci creditele nu se pot cere încă. Fiecare grant se acordă o singură dată pe întreprindere unică și în limita bugetului, așa că ordinea la bancă va conta.
+La 22.12.2026, programul e aprobat prin HG nr. 601/2026, iar BID a publicat pe 11.12.2026 Ghidul solicitantului. BID selectează încă băncile partenere, care pot depune cereri până pe 31.03.2027. Lista lor nu e publicată, deci creditele nu se pot cere încă. Fiecare grant se acordă o singură dată pe întreprindere unică și în limita bugetului, așa că ordinea la bancă va conta.
 
-Surse: HG nr. 601/2026 (Monitorul Oficial nr. 668 din 12.08.2026); prezentarea BID „Investește acasă”, august 2026; fonduri-structurale.ro. Material informativ, sub rezerva normelor programului și ale băncilor partenere.
+Surse: HG nr. 601/2026 (Monitorul Oficial nr. 668 din 12.08.2026); [Ghidul solicitantului, BID, 11.12.2026](https://www.bidromania.eu/sites/default/files/2026-12/GHID%20PROGRAM%20DIASPORA%2011.12.2026.pdf); prezentarea BID „Investește acasă”, august 2026; fonduri-structurale.ro. Material informativ, sub rezerva normelor programului și ale băncilor partenere.

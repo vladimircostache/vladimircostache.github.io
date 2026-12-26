@@ -252,12 +252,14 @@
   ],
   "s": "deschis",
   "open": "21.09.2026",
-  "close": "26.02.2027",
+  "close": "26.04.2027",
   "sum": "60 mil. €",
   "url": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-sprijinirea-companiilor-prin-intermediul-infrastructurilor-suport-de-afaceri-parcuri-industriale/",
   "pg": "Investiții pentru IMM-uri",
   "rez": "Investiții ale companiilor în parcuri industriale din regiunea Sud-Est, pentru competitivitate și locuri de muncă.",
-  "slug": "parcuri-industriale-pentru-companii-sud-est"
+  "slug": "parcuri-industriale-pentru-companii-sud-est",
+  "url2": "https://regiosudest.ro/ghiduri/prioritatea-1/apeluri-active/corrigendum-nr-2-actiunea-1-5-sprijinirea-companiilor-prin-intermediul-infrastructurilor-suport-de-afaceri-operatiunea-a-parcuri-industriale-apel-prse-1-5-a-1-2026-14-12-2026",
+  "label2": "ADR Sud-Est: Corrigendum nr. 2 din 14.12.2026, termen 26.04.2027, ora 14:00"
  },
  {
   "n": "Modernizarea microîntreprinderilor, Nord-Est (Apel 2)",
@@ -635,17 +637,17 @@
   "s": "urmeaza",
   "open": "",
   "close": "",
-  "when": "în pregătire; estimat aprilie 2027, după calendarul ADR București-Ilfov (10.12.2026)",
+  "when": "ghidul e în consultare publică între 21.12.2026 și 29.01.2027; după ghidul final urmează 30 de zile de pregătire și 90 de zile de depunere",
   "sum": "46 mil. €",
   "url": "https://mfe.gov.ro/calendar-apeluri-de-finantare/",
   "src": "Ministerul Investițiilor și Proiectelor Europene, calendarul estimativ al apelurilor",
   "srcname": "calendarul MIPE",
   "pg": "Inovare și tehnologie",
-  "rez": "Dezvoltarea de produse sau procese noi ori mult îmbunătățite, în București și Ilfov. Apelul e în pregătire.",
+  "rez": "Dezvoltarea de produse sau procese noi ori mult îmbunătățite, în București și Ilfov: între 300.000 și 1.000.000 € pe proiect. Ghidul e în consultare publică.",
   "slug": "produse-procese-noi-bucuresti-ilfov",
-  "cod": "PR BI P1/1.2/1/2026",
-  "url2": "https://regiobucuresti-ilfov.ro/calendar-apeluri",
-  "label2": "ADR București-Ilfov: calendarul estimativ al apelurilor (10.12.2026)"
+  "cod": "PR BI P1/1.2/1/2027",
+  "url2": "https://regiobucuresti-ilfov.ro/consultare-publica--46-de-milioane-de-euro-pentru-produse-si-procese-noi-dezvoltate-de-imm-urile-din-bucuresti-ilfov",
+  "label2": "ADR București-Ilfov: ghidul în consultare publică (21.12.2026)"
  },
  {
   "n": "Incubatoare și acceleratoare de afaceri, Centru",
@@ -696,12 +698,14 @@
   ],
   "s": "deschis",
   "open": "19.10.2026",
-  "close": "18.01.2027",
+  "close": "19.03.2027",
   "sum": "27,6 mil. €",
   "url": "https://oportunitati-ue.gov.ro/apel/sprijin-pentru-dezvoltarea-tehnologiilor-strategice/",
   "pg": "Inovare și tehnologie",
   "rez": "Investiții ale IMM-urilor și întreprinderilor mari în tehnologii strategice (platforma STEP).",
-  "slug": "step-tehnologii-strategice-sud-vest-oltenia"
+  "slug": "step-tehnologii-strategice-sud-vest-oltenia",
+  "url2": "https://www.fonduri-structurale.ro/stiri/42083/pr-sv-oltenia-s-a-prelungit-apelul-pentru-dezvoltarea-tehnologiilor-strategice",
+  "label2": "Prelungirea până pe 19.03.2027, ora 12:00 (ADR Sud-Vest Oltenia, 18.12.2026, preluată de fonduri-structurale.ro)"
  },
  {
   "n": "Produse și servicii noi prin inovare (PoCIDIF)",
@@ -1167,7 +1171,7 @@
   ],
   "s": "deschis",
   "open": "02.12.2026",
-  "close": "15.01.2027",
+  "close": "15.02.2027",
   "when": "",
   "sum": "77 mil. €",
   "url": "https://oportunitati-ue.gov.ro/apel/promovarea-infrastructurii-pentru-o-mobilitate-cu-emisii-zero-in-sprijinul-intreprinderilor-si-comunitatilor-e-move-ro-submasura-3-2/",
@@ -1177,7 +1181,7 @@
   "cod": "Schema 5, Submăsura 3",
   "ghid": "27.11.2026",
   "url2": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5",
-  "label2": "Ministerul Transporturilor: ghidul final (OMTI nr. 1207/24.11.2026) și calendarul apelului (OMTI nr. 1218/27.11.2026)"
+  "label2": "Ministerul Transporturilor: ghidul final (OMTI nr. 1207/24.11.2026) și calendarul apelului (OMTI nr. 1218/27.11.2026, modificat prin OMTI nr. 1297/18.12.2026)"
  },
  {
   "n": "Camioane electrice N3 pentru transportul de marfă",
@@ -1251,7 +1255,7 @@
   "s": "urmeaza",
   "open": "",
   "close": "",
-  "when": "BID selectează băncile partenere; creditele nu se pot cere încă",
+  "when": "ghidul solicitantului e publicat (11.12.2026); BID selectează încă băncile partenere, deci creditele nu se pot cere încă",
   "sum": "506 mil. lei",
   "url": "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa",
   "srcname": "Banca de Investiții și Dezvoltare (BID)",
@@ -1402,7 +1406,7 @@
   ],
   "s": "deschis",
   "open": "31.08.2026",
-  "close": "27.11.2026",
+  "close": "11.01.2027",
   "sum": "5,9 mil. €",
   "url": "https://oportunitati-ue.gov.ro/apel/sprijin-pentru-dezvoltarea-turismului-in-mediul-rural-apel-nr-2/",
   "pg": null,
@@ -1661,7 +1665,7 @@
   ],
   "s": "deschis",
   "open": "29.10.2026",
-  "close": "31.12.2026",
+  "close": "15.02.2027",
   "sum": "45,8 mil. €",
   "url": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-step-vet-formare-profesionala-la-locul-de-munca-pentru-elevii-din-invatamantul-profesional-si-tehnic-inclusiv-invatamantul-dual-si-invatamantul-postliceal-in-tehnolog/",
   "pg": null,

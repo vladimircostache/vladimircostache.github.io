@@ -2,7 +2,7 @@
 
 Pentru firmele, IMM-uri sau întreprinderi mari, care creează ori dezvoltă un parc industrial în regiunea Sud-Est. Se finanțează, prin ajutor de stat regional, terenul și amenajarea lui, drumurile din interiorul parcului și liniile de cale ferată interne, plus, prin ajutor de minimis, investiții pentru economie de energie și surse regenerabile.
 
-Alocarea apelului e de 60 mil. €, iar depunerea durează până la sfârșitul lui februarie 2027.
+Alocarea apelului e de 60 mil. €, iar depunerea durează până pe 26 aprilie 2027.
 
 ## La ce să fiți atenți
 
@@ -18,6 +18,6 @@ Alocarea apelului e de 60 mil. €, iar depunerea durează până la sfârșitul
 - documentația tehnico-economică a infrastructurii parcului
 - situațiile financiare și declarația privind ajutoarele de stat și de minimis
 
-Depunerea: 21.09.2026 – 26.02.2027.
+Depunerea: 21.09.2026 – 26.04.2027, ora 14:00, după Corrigendumul nr. 2 din 14.12.2026. ADR Sud-Est a prelungit termenul ca solicitanții să-și poată adapta documentațiile tehnice la Legea nr. 169/2026. Termenul anterior era 26.02.2027.
 
 Surse: pagina apelului pe oportunitati-ue.gov.ro, citită pe 06.11.2026. Material informativ, sub rezerva Ghidului solicitantului.

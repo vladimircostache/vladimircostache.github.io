@@ -19,6 +19,6 @@ Grantul e între 500.000 și 10.000.000 € pe proiect, iar alocarea apelului e 
 - documentația tehnică a construcțiilor și ofertele pentru echipamente
 - situațiile financiare pe ultimii ani
 
-Depunerea: 19.10.2026 – 18.01.2027. Criteriile de eligibilitate sunt în capitolul 5 al ghidului.
+Depunerea: 19.10.2026 – 19.03.2027, ora 12:00, după prelungirea anunțată de ADR Sud-Vest Oltenia pe 18.12.2026. Termenul inițial era 18.01.2027. Criteriile de eligibilitate sunt în capitolul 5 al ghidului.
 
 Surse: pagina apelului pe oportunitati-ue.gov.ro, citită pe 06.11.2026. Material informativ, sub rezerva Ghidului solicitantului.

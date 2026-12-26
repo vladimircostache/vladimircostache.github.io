@@ -6,12 +6,12 @@ Exemple de proiecte potrivite:
 
 - flote de logistică, curierat, distribuție sau transport de persoane;
 - magazine, centre comerciale, hoteluri, parcări, benzinării;
-- operatori de stații, aeroporturi (inclusiv GPU electrice), porturi și parcuri industriale.
+- operatori de stații, aeroporturi (inclusiv GPU electrice) și parcuri industriale. Stațiile amplasate în porturi nu sunt eligibile, potrivit ghidului pentru Submăsura 1.
 
 Schema are 262 mil. €, împărțiți în trei submăsuri:
 
-- **Submăsura 1, 66 mil. €:** stațiile;
-- **Submăsura 2, 92 mil. €:** stații pentru flotă, cu producție de energie verde și stocare;
+- **Submăsura 1, 66 mil. €:** stațiile, pentru flotă, pentru public sau mixte. Ghidul final a apărut pe 23.12.2026; apelul nu e lansat încă;
+- **Submăsura 2, 92 mil. €:** stații pentru flotă, cu producție de energie verde și stocare. Ghidul final a apărut pe 22.12.2026; apelul nu e lansat încă;
 - **Submăsura 3, 104 mil. €:** stații publice, cu producție de energie verde și stocare. **Are un apel deschis acum, cu 77 mil. €.**
 
 Grantul acoperă până la 100% din cheltuielile eligibile fără TVA, cel mult 25 mil. € pe întreprindere. Nu pot aplica firmele nou-înființate, cele în dificultate, agricultura primară și pescuitul.
@@ -36,6 +36,8 @@ Grantul acoperă până la 100% din cheltuielile eligibile fără TVA, cel mult 
 - declarația și autoevaluarea DNSH, bugetul și declarațiile-tip din ghid
 - pentru contractare: extrasul de carte funciară, certificatul de urbanism, certificatele fiscale, bilanțurile pe ultimii 2 ani și hotărârea AGA privind contribuția proprie
 
-Depunerea pentru Submăsura 3 se face în MySMIS2021, între 02.12.2026 și 15.01.2027. Punctajele se publică pe 12.02.2027, iar contractele se semnează între 21 și 28.06.2027. Pentru submăsurile 1 și 2, sursele consultate la 03.12.2026 nu anunță niciun apel.
+Depunerea pentru Submăsura 3 se face în MySMIS2021, între 02.12.2026 și 15.02.2027, ora 23:59; termenul inițial era 15.01.2027. Punctajele se publică pe 10.03.2027, iar contractele se semnează între 21 și 28.06.2027.
 
-Surse: OMTI nr. 1.318/2025, modificat prin OMTI nr. 755/2026 și nr. 821/2026; Ghidul solicitantului pentru Submăsura 3, aprobat prin OMTI nr. 1207/24.11.2026 (Monitorul Oficial nr. 990 și 990 bis din 27.11.2026); calendarul apelului, OMTI nr. 1218/27.11.2026; fonduri.mt.ro și oportunitati-ue.gov.ro. Material informativ, sub rezerva Ghidului solicitantului.
+Pentru Submăsura 1, ghidul prevede lansarea apelului în cel mult 30 de zile de la publicarea în Monitorul Oficial, adică până în jurul datei de 22.01.2027. Dacă nu aveți încă ATR-ul, trimiteți documentația la operatorul de rețea înainte de lansare.
+
+Surse: OMTI nr. 1.318/2025, modificat prin OMTI nr. 755/2026 și nr. 821/2026; Ghidul solicitantului pentru Submăsura 3, aprobat prin OMTI nr. 1207/24.11.2026 (Monitorul Oficial nr. 990 și 990 bis din 27.11.2026); calendarul apelului, OMTI nr. 1218/27.11.2026, modificat prin OMTI nr. 1297/18.12.2026; Ghidul pentru Submăsura 1, OMTI nr. 1293/18.12.2026 (Monitorul Oficial nr. 1048 și 1048 bis din 23.12.2026); Ghidul pentru Submăsura 2, OMTI nr. 1292/18.12.2026; fonduri.mt.ro și oportunitati-ue.gov.ro. Material informativ, sub rezerva Ghidului solicitantului.
